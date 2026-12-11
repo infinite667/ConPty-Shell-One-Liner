@@ -16,13 +16,14 @@
 
 - [Features](#features)
 - [Usage](#usage)
-  - [Example](#example)
 - [Listener](#listener)
 - [Requirements](#requirements)
 - [Credits](#credits)
-- [Disclaimer](#disclaimer)
 - [License](#license)
-- [Maintainer](#maintainer)
+- [Disclaimer](#disclaimer)
+- [Researcher](#researcher)
+
+---
 
 ---
 
@@ -31,7 +32,6 @@
 A lightweight PowerShell one-liner for downloading and executing **Invoke-ConPtyShell** to establish a fully interactive reverse shell using Windows ConPTY.
 
 > **For authorized security testing and lab environments only.**
-
 
 ## Features
 
@@ -87,16 +87,18 @@ stty raw -echo; (stty size; cat) | nc -lvnp 33413
 
 ---
 
+## License
+
+This repository is provided for educational purposes. Please refer to the original project's license and terms of use where applicable.
+
 ## Disclaimer
 
 This project is intended solely for authorized security assessments, penetration testing, educational use, and laboratory environments. Do not use it against systems or networks without explicit permission. The author assumes no responsibility for misuse or damage resulting from the use of this project.
 
 ---
 
-## License
+## Researcher
 
-This repository is provided for educational purposes. Please refer to the original project's license and terms of use where applicable.
+**Murat Mehmeti** — [infinite667](https://github.com/infinite667)
 
-## Maintainer
-
-Murat Mehmeti — [infinite667](https://github.com/infinite667).
+[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
