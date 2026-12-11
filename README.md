@@ -1,5 +1,7 @@
 # Invoke-ConPtyShell Reverse Shell Launcher
 
+> A PowerShell example project documenting ConPTY-based reverse-shell research for authorized labs.
+
 A lightweight PowerShell one-liner for downloading and executing **Invoke-ConPtyShell** to establish a fully interactive reverse shell using Windows ConPTY.
 
 > **For authorized security testing and lab environments only.**
