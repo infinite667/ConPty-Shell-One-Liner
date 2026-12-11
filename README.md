@@ -1,12 +1,37 @@
 # Invoke-ConPtyShell Reverse Shell Launcher
 
+<div align="center">
+
+![Language: PowerShell](https://img.shields.io/badge/Language-PowerShell-5391FE?style=flat-square) ![Target: Windows](https://img.shields.io/badge/Target-Windows-0078D6?style=flat-square) ![Project: Shell Example](https://img.shields.io/badge/Project-Shell%20Example-5B6CFF?style=flat-square)
+
+*A PowerShell example project documenting ConPTY-based reverse-shell research for authorized labs.*
+
+**Developed by [Murat Mehmeti — infinite667](https://github.com/infinite667)**
+
+</div>
+
+---
+
+## Table of Contents
+
+- [Features](#features)
+- [Usage](#usage)
+  - [Example](#example)
+- [Listener](#listener)
+- [Requirements](#requirements)
+- [Credits](#credits)
+- [Disclaimer](#disclaimer)
+- [License](#license)
+- [Maintainer](#maintainer)
+
+---
+
 > A PowerShell example project documenting ConPTY-based reverse-shell research for authorized labs.
 
 A lightweight PowerShell one-liner for downloading and executing **Invoke-ConPtyShell** to establish a fully interactive reverse shell using Windows ConPTY.
 
 > **For authorized security testing and lab environments only.**
 
----
 
 ## Features
 
@@ -71,3 +96,7 @@ This project is intended solely for authorized security assessments, penetration
 ## License
 
 This repository is provided for educational purposes. Please refer to the original project's license and terms of use where applicable.
+
+## Maintainer
+
+Murat Mehmeti — [infinite667](https://github.com/infinite667).
